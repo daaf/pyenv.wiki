@@ -139,7 +139,7 @@ such behavior is unpredictable and therefore harmful.
     which pyenv
     ```
 
-2.  Check that pyenv's shims directory is in PATH:
+2.  Check that pyenv's shims directory is in your PATH:
 
     ```sh
     echo $PATH | grep --color=auto "$(pyenv root)/shims"
