@@ -147,7 +147,7 @@ such behavior is unpredictable and therefore harmful.
 
     If not, see the `pyenv init` step in [installation instructions].
 
-[installation instructions]: ../../#installation
+[installation instructions]: https://github.com/pyenv/pyenv/blob/master/README.md#installation
 
 
 ### pyenv is installed but things just aren't working for me!
@@ -159,7 +159,7 @@ git clone https://github.com/pyenv/pyenv-doctor.git "$(pyenv root)/plugins/pyenv
 pyenv doctor
 ```
 
-[issues]: ../../issues
+[issues]: https://github.com/pyenv/pyenv/issues
 [Gist]: https://gist.github.com/
 
 
