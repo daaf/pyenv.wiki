@@ -145,9 +145,9 @@ such behavior is unpredictable and therefore harmful.
     echo $PATH | grep --color=auto "$(pyenv root)/shims"
     ```
 
-    If not, see the `pyenv init` step in [installation instructions].
+    If not, see [Configure your shell's environment for pyenv] in the installation instructions.
 
-[installation instructions]: https://github.com/pyenv/pyenv/blob/master/README.md#installation
+[Configure your shell's environment for pyenv]: https://github.com/pyenv/pyenv/blob/master/README.md#basic-github-checkout
 
 
 ### pyenv is installed but things just aren't working for me!
